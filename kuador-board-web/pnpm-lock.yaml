@@ -176,11 +176,11 @@ importers:
         specifier: 3.2.2
         version: 3.2.2(react@19.3.1)
       '@primereact/core':
-        specifier: 11.2.3
-        version: 11.2.3(react@19.3.1)
+        specifier: 11.2.4
+        version: 11.2.4(react@19.3.1)
       '@primereact/ui':
-        specifier: 11.2.3
-        version: 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 11.2.4
+        version: 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@primeuix/themes':
         specifier: 3.1.1
         version: 3.1.1
@@ -188,17 +188,17 @@ importers:
         specifier: 2.1.1
         version: 2.1.1
       lucide-react:
-        specifier: 1.73.0
-        version: 1.73.0(@types/react@19.3.0)(react@19.3.1)
+        specifier: 1.82.0
+        version: 1.82.0(@types/react@19.3.3)(react@19.3.1)
       mermaid:
-        specifier: 12.2.0
-        version: 12.2.0
+        specifier: 12.4.0
+        version: 12.4.0
       next:
         specifier: 16.4.6
         version: 16.4.6(@babel/core@7.29.13(supports-color@7.2.0))(@playwright/test@1.65.1)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       primereact:
-        specifier: 11.2.3
-        version: 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 11.2.4
+        version: 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       qrcode:
         specifier: 1.5.4
         version: 1.5.4
@@ -210,7 +210,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-markdown:
         specifier: 10.1.0
-        version: 10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0)
+        version: 10.1.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0)
       remark-gfm:
         specifier: 4.0.1
         version: 4.0.1(supports-color@7.2.0)
@@ -235,10 +235,10 @@ importers:
         version: 1.5.6
       '@types/react':
         specifier: ^19
-        version: 19.3.0
+        version: 19.3.3
       '@types/react-dom':
         specifier: ^19
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@types/three':
         specifier: 0.187.0
         version: 0.187.0
@@ -708,30 +708,33 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@primereact/core@11.2.3':
-    resolution: {integrity: sha512-5HN9q8DWzL8fR7fs2+GwJ1iB4AuA+5bv9Qm9ZrcP2HccpUKsA0EUuzTO2+gusH8bpt8uIrJwQcpbkxJP/RiNQA==}
+  '@primereact/core@11.2.4':
+    resolution: {integrity: sha512-t2QYy/QbT1FdPHj3S0HMIQhtRSL0N4Oao7F1oljQYsn7O1qZ3d+ayYGnbkFg1yAa6COOhESh1lX+ddPSgLj68w==}
     peerDependencies:
       react: '>=19.0.0'
 
-  '@primereact/headless@11.2.3':
-    resolution: {integrity: sha512-goTN+xGh5mtuldCmO/eLiM1VDbiaO557y65ZZdbbDOlyWAIPZ8THsiysXKk5a8nmtaalZn8IB8KbItC40zg3Hg==}
+  '@primereact/headless@11.2.4':
+    resolution: {integrity: sha512-mru8T0Vlxoo87dMwSSeXTa8RfoZ7H1YjscksmWYR8klH8UNGRPW8VLw8Qx8+PK3rr5T/DVRLYpZat4WJKZCwvw==}
+    peerDependencies:
+      react: '>=19.0.0'
+      react-dom: '>=19.0.0'
 
-  '@primereact/hooks@11.2.3':
-    resolution: {integrity: sha512-9JTZ7CN+LSeECo75S79DqQ3XgetYzusLBBe55yMihLAsDrIYlaYzn37QWCeKXucgonzJamnQFc9lNR2wj9MQxg==}
+  '@primereact/hooks@11.2.4':
+    resolution: {integrity: sha512-bFj+FDmI7pZVdkQ1QdGfzewqqilDFDbTWwrb28gK8wC5KjS6u5Bso9MSZB0sGCR0YEGbfXj2rvNCBXkxAxdneg==}
     peerDependencies:
       react: '>=19.0.0'
 
-  '@primereact/styles@11.2.3':
-    resolution: {integrity: sha512-81TSWydW/poMdFLSD5umkKfNWZnyjsgXCsxyORmMag2DsU5l+5oXYoMTPshnoPhLhiCBWHaaB8d2a1I9j2u4Tw==}
+  '@primereact/styles@11.2.4':
+    resolution: {integrity: sha512-kif4tTgjrn8+hihAkcRdmgKGOjoIRdSbd/cVCh209NxZ3ZjJNKTtwgAEgdLbn2aiDsB6IAlIQrFt3J2rk5Pjkg==}
 
-  '@primereact/types@11.2.3':
-    resolution: {integrity: sha512-QkN3bcLCUPwwSFU27dtm3plT+PuGZUmrQxYM3Exwojpt10p3SBWvlUu/7hjRIJt8OYyMlsqkcGbT+uJiX1Q9Fg==}
+  '@primereact/types@11.2.4':
+    resolution: {integrity: sha512-pj4dcEWQ/fzeQ5WgXPQd8+lngWLBQDkbAhngz+bKXPzW6u+ttcuPWIR+rH70s8lyE42joWcqLEntO6hD/d22rQ==}
     peerDependencies:
       '@primeuix/motion': ^1.0.0
       '@primeuix/styled': ^1.2.0
 
-  '@primereact/ui@11.2.3':
-    resolution: {integrity: sha512-FYG6bom1XFZgV4g/Od0UYzkw/jP0SaxR7rtUHEZN81Yndh+sF/7kYuraXUvXnFg360ma+h6tc/EUS32VYNvUCA==}
+  '@primereact/ui@11.2.4':
+    resolution: {integrity: sha512-/j3yViywrEkqC4jvvccoIZs+htNmqe1f7xE0k/yP4Kxkaz/Nf/cVI30bgMebRpijcViQn528c4cc9flPKT1iJQ==}
     peerDependencies:
       react: '>=19.0.0'
 
@@ -991,8 +994,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/stats.js@0.17.4':
     resolution: {integrity: sha512-jIBvWWShCvlBqBNIZt0KAshWpvSjhkwkEu4ZUcASoAvhmrgAUI2t1dXrjSL4xXVLB4FznPrIsX3nKXFl/Dt4vA==}
@@ -1635,8 +1638,8 @@ packages:
   electron-to-chromium@1.5.478:
     resolution: {integrity: sha512-pftG+ma5Lm8O6/p45bhYT6StBN5ziQymaRzmCZwFl8DwWHKPPD93FdOmP1aqftcepolQYvrcyTLa17kE8Yf+jg==}
 
-  elkjs@0.9.3:
-    resolution: {integrity: sha512-f/ZeWvW/BCXbhGEf1Ujp29EASo/lk1FDnETgNKwJrsVvGZhUWCZyg3xLJjAsxfOmt8KjswHmI5EwCQcPMpOYhQ==}
+  elkjs@0.12.2:
+    resolution: {integrity: sha512-YC42gyUwsOeKWB/EVTr1abEnNhDEoz+qeLshCBufNW0qrJPcxk+/s1lih4Sbke4BOgjficJGvJ2D9jL/QTC/ew==}
 
   emoji-regex@8.0.0:
     resolution: {integrity: sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A==}
@@ -2327,8 +2330,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-react@1.73.0:
-    resolution: {integrity: sha512-fVOzGviL9mTfHenG1PbCfIceavyGlnpYNSYr+aGZHLRymAJ7DTP6KHuqt0uBkCKAoenr1UVkwSbDIYt2xIesEQ==}
+  lucide-react@1.82.0:
+    resolution: {integrity: sha512-6jSApJxVZnyOGO5q7ygxiaVmzt87OtkfzpU5aD14ph32W78hBtmwEkVj2ehGyhfEynSM6TEEnFhPq24QhSOz6g==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -2400,8 +2403,8 @@ packages:
     resolution: {integrity: sha512-8q7VEgMJW4J8tcfVPy8g09NcQwZdbwFEqhe/WZkoIzjn/3TGDwtOCYtXGxA3O8tPzpczCCDgv+P2P5y00ZJOOg==}
     engines: {node: '>= 8'}
 
-  mermaid@12.2.0:
-    resolution: {integrity: sha512-w7nr/SFrLO7BaVTs3dQTvYSV6nYSBj0Yy9DjBhsIJtAcHqRzXSq4Pg32ujHZ/AdWsAMNEvvhbm5dt9E2tOiHzw==}
+  mermaid@12.4.0:
+    resolution: {integrity: sha512-j2gvsGUFeS/53WdYLl9H5G2YtMZX9G/PlCvV3E5Pf4j5XSnK19DwazU6wki7OTcKeYKed7+qujRDLhy8NV2zBg==}
     engines: {node: '>=22.12.0'}
 
   meshoptimizer@1.1.1:
@@ -2684,8 +2687,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  primereact@11.2.3:
-    resolution: {integrity: sha512-5MosP4seTRgpTkcg8yqUUpzgj86b+Eq2U4CEQTHpnQMoLTMuO91N+HExXW6sCtoxiwOZuUz4JCfThUq/tx3kEQ==}
+  primereact@11.2.4:
+    resolution: {integrity: sha512-HhFOhA8ebEWXuZvtVdOLcPuNGlqiF1yLL8b9y8i4gDLgIAwPVwS+3CgaLNuRE4L9ehBWWL6dPHWDVEX4MuMsWQ==}
     peerDependencies:
       react: '>=19.0.0'
       react-dom: '>=19.0.0'
@@ -3054,10 +3057,6 @@ packages:
 
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
-
-  uuid@14.0.3:
-    resolution: {integrity: sha512-Sc5u1VVln93y1Xnz4R+CunOZc7R9LUcTmhj7Rc7Eg3HVcf7rVn2FOoa812fe0W8p3jD7xeoGSYbfqCGGH2B6xw==}
-    hasBin: true
 
   vfile-message@4.0.4:
     resolution: {integrity: sha512-66ycRswIkNmHH9PHku7ADtv5RVwgIrOcuv3J8Svz6h4qgGRrKVa+9/neuKyJZUXyOpYwLTvS+whZ4R2urHHgQg==}
@@ -3541,10 +3540,10 @@ snapshots:
     dependencies:
       playwright: 1.65.1
 
-  '@primereact/core@11.2.3(react@19.3.1)':
+  '@primereact/core@11.2.4(react@19.3.1)':
     dependencies:
-      '@primereact/hooks': 11.2.3(react@19.3.1)
-      '@primereact/types': 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/hooks': 11.2.4(react@19.3.1)
+      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/locale': 0.1.0
       '@primeuix/motion': 1.0.0
@@ -3552,42 +3551,45 @@ snapshots:
       '@primeuix/utils': 0.8.3
       react: 19.3.1
 
-  '@primereact/headless@11.2.3(@primeuix/motion@1.0.0)(react@19.3.1)':
+  '@primereact/headless@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@primereact/core': 11.2.3(react@19.3.1)
-      '@primereact/hooks': 11.2.3(react@19.3.1)
-      '@primereact/types': 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/core': 11.2.4(react@19.3.1)
+      '@primereact/hooks': 11.2.4(react@19.3.1)
+      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeui/license-manager': 1.1.0
       '@primeuix/styled': 1.2.0
       '@primeuix/utils': 0.8.3
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@primeuix/motion'
-      - react
 
-  '@primereact/hooks@11.2.3(react@19.3.1)':
+  '@primereact/hooks@11.2.4(react@19.3.1)':
     dependencies:
       '@primeuix/utils': 0.8.3
       react: 19.3.1
 
-  '@primereact/styles@11.2.3(@primeuix/motion@1.0.0)':
+  '@primereact/styles@11.2.4(@primeuix/motion@1.0.0)':
     dependencies:
-      '@primereact/types': 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
       '@primeuix/styled': 1.2.0
       '@primeuix/styles': 3.1.1
       '@primeuix/utils': 0.8.3
     transitivePeerDependencies:
       - '@primeuix/motion'
 
-  '@primereact/types@11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)':
+  '@primereact/types@11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)':
     dependencies:
       '@primeuix/motion': 1.0.0
       '@primeuix/styled': 1.2.0
 
-  '@primereact/ui@11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@primereact/ui@11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@primereact/styles': 11.2.3(@primeuix/motion@1.0.0)
-      '@primereact/types': 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
-      primereact: 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@primereact/core': 11.2.4(react@19.3.1)
+      '@primereact/styles': 11.2.4(@primeuix/motion@1.0.0)
+      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primeuix/utils': 0.8.3
+      primereact: 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     transitivePeerDependencies:
       - '@primeuix/motion'
@@ -3846,11 +3848,11 @@ snapshots:
     dependencies:
       '@types/node': 20.19.43
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -4523,7 +4525,7 @@ snapshots:
 
   electron-to-chromium@1.5.478: {}
 
-  elkjs@0.9.3: {}
+  elkjs@0.12.2: {}
 
   emoji-regex@8.0.0: {}
 
@@ -5340,11 +5342,11 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.73.0(@types/react@19.3.0)(react@19.3.1):
+  lucide-react@1.82.0(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   magic-string@1.4.5:
     dependencies:
@@ -5515,7 +5517,7 @@ snapshots:
 
   merge2@1.4.1: {}
 
-  mermaid@12.2.0:
+  mermaid@12.4.0:
     dependencies:
       '@braintree/sanitize-url': 7.1.2
       '@iconify/utils': 3.1.7
@@ -5531,7 +5533,7 @@ snapshots:
       dagre-d3-es: 7.0.14
       dayjs: 1.11.23
       dompurify: 3.4.18
-      elkjs: 0.9.3
+      elkjs: 0.12.2
       es-toolkit: 1.53.2
       katex: 0.18.10
       khroma: 2.1.0
@@ -5539,7 +5541,6 @@ snapshots:
       roughjs: 4.6.6
       stylis: 4.4.0
       ts-dedent: 2.3.0
-      uuid: 14.0.3
 
   meshoptimizer@1.1.1: {}
 
@@ -5935,16 +5936,17 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  primereact@11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  primereact@11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@primereact/core': 11.2.3(react@19.3.1)
-      '@primereact/headless': 11.2.3(@primeuix/motion@1.0.0)(react@19.3.1)
-      '@primereact/types': 11.2.3(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primereact/core': 11.2.4(react@19.3.1)
+      '@primereact/headless': 11.2.4(@primeuix/motion@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@primereact/types': 11.2.4(@primeuix/motion@1.0.0)(@primeuix/styled@1.2.0)
+      '@primeuix/styled': 1.2.0
+      '@primeuix/utils': 0.8.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@primeuix/motion'
-      - '@primeuix/styled'
 
   prop-types@15.8.1:
     dependencies:
@@ -5971,11 +5973,11 @@ snapshots:
 
   react-is@16.13.1: {}
 
-  react-markdown@10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@7.2.0):
+  react-markdown@10.1.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0):
     dependencies:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       devlop: 1.1.0
       hast-util-to-jsx-runtime: 2.3.7(supports-color@7.2.0)
       html-url-attributes: 3.0.1
@@ -6462,8 +6464,6 @@ snapshots:
   uri-js@4.4.1:
     dependencies:
       punycode: 2.3.1
-
-  uuid@14.0.3: {}
 
   vfile-message@4.0.4:
     dependencies:

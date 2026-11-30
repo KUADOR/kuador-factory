@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -19,11 +19,11 @@
 
     <properties>
         <java.version>25</java.version>
-        <spring-modulith.version>2.1.2</spring-modulith.version>
-        <springdoc.version>3.2.0</springdoc.version>
-        <anthropic.version>3.9.0</anthropic.version>
+        <spring-modulith.version>2.2.0</spring-modulith.version>
+        <springdoc.version>3.2.1</springdoc.version>
+        <anthropic.version>3.14.0</anthropic.version>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <awssdk.version>2.59.1</awssdk.version>
+        <awssdk.version>2.59.10</awssdk.version>
     </properties>
 
     <dependencyManagement>
@@ -120,7 +120,7 @@
         <dependency>
             <groupId>org.dhatim</groupId>
             <artifactId>fastexcel-reader</artifactId>
-            <version>0.20.2</version>
+            <version>0.20.3</version>
         </dependency>
         <dependency>
             <groupId>com.h2database</groupId>
@@ -130,7 +130,7 @@
         <dependency>
             <groupId>com.github.librepdf</groupId>
             <artifactId>openpdf</artifactId>
-            <version>3.0.5</version>
+            <version>3.0.6</version>
         </dependency>
         <dependency>
             <groupId>org.apache.pdfbox</groupId>
@@ -140,7 +140,7 @@
         <dependency>
             <groupId>org.dhatim</groupId>
             <artifactId>fastexcel</artifactId>
-            <version>0.20.2</version>
+            <version>0.20.3</version>
             <scope>test</scope>
         </dependency>
         <!-- Catálogo de fábrica (catalog/defaults.yaml) -->
